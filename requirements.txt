@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+psycopg2-binary
+python-dotenv
+httpx
+pip install passlib[bcrypt]
+sendgrid
+pydantic[email]
